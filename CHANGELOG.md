@@ -2,6 +2,8 @@
 
 ## Release in-progress
 
+* Pickup latest qa-parent 1.0.25 that generates SBOM automatically.
+
 ## 1.0.10
 
 ### API Changes
