@@ -35,9 +35,6 @@ jobs:
     - name: Build Test and Verify for JDK17
       run: mvn -B -U clean verify
 
-    # Generate SBOM (default is bom.json, bom.xml)
-    - name: Generate SBOM
-      run: mvn org.cyclonedx:cyclonedx-maven-plugin:2.9.3:makeAggregateBom
     # Upload SBOMs
     - name: Upload SBOMs as GitHub Artifact
       uses: actions/upload-artifact@v7
@@ -49,7 +46,7 @@ jobs:
         overwrite: true
         retention-days: 7
 
-    # Scan Project for vulnernabilities (Scanning the SBOM with trivy  does not play nice with sonarcloud)
+    # Scan Project for vulnernabilities (Scanning the SBOM with trivy does not play nice with sonarcloud)
     - name: Run Trivy vulnerability scanner
       uses: aquasecurity/trivy-action@v0.36.0 # NOSONAR
       with:

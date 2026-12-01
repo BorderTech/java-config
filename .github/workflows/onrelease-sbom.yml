@@ -30,7 +30,6 @@ jobs:
         TAG_NAME: ${{ github.event.release.tag_name }}
       run: >
         mvn -B -U package
-        org.cyclonedx:cyclonedx-maven-plugin:2.9.3:makeAggregateBom
         -DskipTests=true
         -DoutputFormat=json
         -DoutputName="${REPO_NAME}-${TAG_NAME}.cdx"
