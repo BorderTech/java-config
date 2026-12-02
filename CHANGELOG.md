@@ -2,7 +2,7 @@
 
 ## Release in-progress
 
-* Pickup latest qa-parent 1.0.25 that generates SBOM automatically.
+* Pickup latest qa-parent 1.0.26 that generates json SBOM automatically.
 
 ## 1.0.10
 
