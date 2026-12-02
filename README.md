@@ -35,7 +35,7 @@ Add dependency:
   <dependency>
     <groupId>com.github.bordertech.config</groupId>
     <artifactId>config</artifactId>
-    <version>1.0.10</version>
+    <version>1.0.11</version>
   </dependency>
   ....
 </project>
